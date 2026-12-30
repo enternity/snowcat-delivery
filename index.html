@@ -717,7 +717,7 @@ parcel.addEventListener("click", () => {
   parcel.hidden = true;
   action.hidden = false;
   effect("win");
-  showNote("Для Ани", "Аня, с Новым годом!", "Эта картина по номерам для тебя. Рома, спасибо за доставку! Игру я сделал для вас двоих.", "Сыграть ещё раз", "Твой Тайный Санта - Артём");
+  showNote("Для Ани", "Аня, с Новым годом!", "Картина для тебя, а игру я придумал для вас двоих. Сам приехать не смог, так что пришлось тайком передать подарок Роме. Ром, спасибо за доставку! Котам я бы второй раз не доверил.", "Сыграть ещё раз", "Твой Тайный Санта, Артём");
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
     for (let i = 0; i < 36; i++) {
       const flake = document.createElement("i");
@@ -792,6 +792,7 @@ sound.addEventListener("click", async () => {
     sound.disabled = true;
   }
 });
+
 </script>
 </body>
 </html>
